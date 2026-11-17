@@ -1,4 +1,4 @@
-# comparativa-emuladores-aws
+# floci vs the official AWS local emulator
 
 One integration test suite, run unchanged against two local AWS emulators:
 
