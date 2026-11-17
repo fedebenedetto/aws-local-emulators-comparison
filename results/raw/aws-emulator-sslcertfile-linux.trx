@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="48b5fbd9-ab7b-4d73-b357-6c3ec471efbb" name="@221edfc9af9b 2026-11-12 20:04:28" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-12T20:04:28.4303427+00:00" queuing="2026-11-12T20:04:28.4303428+00:00" start="2026-11-12T20:04:27.6164624+00:00" finish="2026-11-12T20:04:38.1872984+00:00" />
+  <TestSettings name="default" id="17004f2e-1844-4231-af50-a5dd629fa90a">
+    <Deployment runDeploymentRoot="_221edfc9af9b_2026-11-12_20_04_28" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="3f061ca0-8485-4944-a2c2-98ca31f5c0e3" testId="c749b2b2-706a-f7d4-0f1c-4a6769306123" testName="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.ManualRotationSteps_PendingVersionPromotedToCurrent" computerName="221edfc9af9b" duration="00:00:00.0169943" startTime="2026-11-12T20:04:28.9753047+00:00" endTime="2026-11-12T20:04:28.9924291+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3f061ca0-8485-4944-a2c2-98ca31f5c0e3" />
+    <UnitTestResult executionId="5152dac2-6164-4be6-8bed-97478714b5f9" testId="460f9404-af13-6003-aab3-5fc600227c0a" testName="EmulatorComparison.Tests.S3.S3Tests.DeleteBucket_WhenNotEmpty_ThrowsBucketNotEmpty" computerName="221edfc9af9b" duration="00:00:00.0050983" startTime="2026-11-12T20:04:28.3722130+00:00" endTime="2026-11-12T20:04:28.3774490+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5152dac2-6164-4be6-8bed-97478714b5f9" />
+    <UnitTestResult executionId="fdd72ca5-848b-483c-aa46-3264d775addc" testId="7f6885bb-9f45-dc93-5a52-6edd75382927" testName="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.UpdateSecret_ChangesDescriptionAndValue" computerName="221edfc9af9b" duration="00:00:00.0073691" startTime="2026-11-12T20:04:28.9930630+00:00" endTime="2026-11-12T20:04:29.0001582+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fdd72ca5-848b-483c-aa46-3264d775addc" />
+    <UnitTestResult executionId="7933ad73-cab1-45d5-a939-7f45475ffea1" testId="642741df-3be7-abae-eb69-8f680a1e8579" testName="EmulatorComparison.Tests.Validation.ValidationErrorTests.S3_PutBucketWithInvalidName_ThrowsInvalidBucketName" computerName="221edfc9af9b" duration="00:00:00.0022999" startTime="2026-11-12T20:04:38.1458667+00:00" endTime="2026-11-12T20:04:38.1484030+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7933ad73-cab1-45d5-a939-7f45475ffea1" />
+    <UnitTestResult executionId="193e21df-99c8-448b-942b-a5746aaf7ff6" testId="29cee58e-52f2-1c05-322a-cd7f57acd804" testName="EmulatorComparison.Tests.Validation.ValidationErrorTests.S3_CompleteMultipartWithTooSmallFirstPart_ThrowsEntityTooSmall" computerName="221edfc9af9b" duration="00:00:00.0349341" startTime="2026-11-12T20:04:38.1105305+00:00" endTime="2026-11-12T20:04:38.1457563+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="193e21df-99c8-448b-942b-a5746aaf7ff6" />
+    <UnitTestResult executionId="22813736-6738-4be9-af26-24f1a979f7bf" testId="65e6c067-1486-91f6-5c6c-26e0ef19e44c" testName="EmulatorComparison.Tests.Sqs.SqsTests.ChangeMessageVisibility_ToZero_ReleasesMessageImmediately" computerName="221edfc9af9b" duration="00:00:00.0125485" startTime="2026-11-12T20:04:29.0200922+00:00" endTime="2026-11-12T20:04:29.0328399+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="22813736-6738-4be9-af26-24f1a979f7bf" />
+    <UnitTestResult executionId="3ca8e573-badb-42c5-9f28-f7e459cd7297" testId="4c3bd701-5a1a-a526-270c-bba49e9f09d4" testName="EmulatorComparison.Tests.Sqs.SqsTests.DeleteQueue_ThenGetQueueUrl_ThrowsQueueDoesNotExist" computerName="221edfc9af9b" duration="00:00:00.0057326" startTime="2026-11-12T20:04:38.0977305+00:00" endTime="2026-11-12T20:04:38.1037393+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3ca8e573-badb-42c5-9f28-f7e459cd7297" />
+    <UnitTestResult executionId="77d8978c-e568-400f-81d8-02615e24b2c9" testId="36a1d88e-303a-5d07-83b0-026ce81c14e8" testName="EmulatorComparison.Tests.S3.S3Tests.PresignedPutUrl_UploadsObjectWithoutSdk" computerName="221edfc9af9b" duration="00:00:00.0115229" startTime="2026-11-12T20:04:28.3775604+00:00" endTime="2026-11-12T20:04:28.3893056+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="77d8978c-e568-400f-81d8-02615e24b2c9" />
+    <UnitTestResult executionId="378c6da6-4159-4a11-954e-d971ffdbc7dd" testId="4e367d94-7ea2-7c23-a5bf-9207ebaf7abc" testName="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.PutSecretValue_MovesOldVersionToPrevious" computerName="221edfc9af9b" duration="00:00:00.0105238" startTime="2026-11-12T20:04:28.4261655+00:00" endTime="2026-11-12T20:04:28.4369824+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="378c6da6-4159-4a11-954e-d971ffdbc7dd" />
+    <UnitTestResult executionId="93b1ad6b-2eca-45fc-8744-856aeee40135" testId="c29ecbe6-0522-3f64-82e4-c303d8d250e3" testName="EmulatorComparison.Tests.S3.S3Tests.PutBucket_ThenListBuckets_IncludesBucket" computerName="221edfc9af9b" duration="00:00:00.0050099" startTime="2026-11-12T20:04:28.3667315+00:00" endTime="2026-11-12T20:04:28.3720714+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="93b1ad6b-2eca-45fc-8744-856aeee40135" />
+    <UnitTestResult executionId="f7088169-79af-4900-b555-cc187fbdd0e5" testId="c478ed10-7cc3-14d5-9224-883c308e292d" testName="EmulatorComparison.Tests.S3.S3Tests.CopyObject_DuplicatesContentUnderNewKey" computerName="221edfc9af9b" duration="00:00:00.0125980" startTime="2026-11-12T20:04:28.3894514+00:00" endTime="2026-11-12T20:04:28.4022382+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f7088169-79af-4900-b555-cc187fbdd0e5" />
+    <UnitTestResult executionId="2e9c0cc0-3c8a-4537-b7e5-e131b1a77a44" testId="740f2d4e-6746-8941-dfe4-48f9a9501046" testName="EmulatorComparison.Tests.Validation.ValidationErrorTests.SecretsManager_CreateWithStringAndBinary_IsRejected" computerName="221edfc9af9b" duration="00:00:00.0024415" startTime="2026-11-12T20:04:38.1078420+00:00" endTime="2026-11-12T20:04:38.1104491+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2e9c0cc0-3c8a-4537-b7e5-e131b1a77a44" />
+    <UnitTestResult executionId="fbb7d66d-d5c5-46a0-975d-811b12f181ba" testId="4026bfe1-bdf5-abd6-a765-d281589f0ad8" testName="EmulatorComparison.Tests.S3.S3Tests.DeleteObject_ThenGetObject_ThrowsNoSuchKey" computerName="221edfc9af9b" duration="00:00:00.0119199" startTime="2026-11-12T20:04:28.3545099+00:00" endTime="2026-11-12T20:04:28.3666272+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fbb7d66d-d5c5-46a0-975d-811b12f181ba" />
+    <UnitTestResult executionId="e1338fc4-f860-4018-84f6-5875fb135dae" testId="08fe5412-dcad-4b0d-a3a9-b1f33f297d30" testName="EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithDenyPolicy_IsDeniedOnListQueues" computerName="221edfc9af9b" duration="00:00:00.2079377" startTime="2026-11-12T20:04:27.9349975+00:00" endTime="2026-11-12T20:04:28.1531619+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e1338fc4-f860-4018-84f6-5875fb135dae">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.ThrowsAny() Failure: No exception was thrown
+Expected: typeof(Amazon.SQS.AmazonSQSException)</Message>
+          <StackTrace>   at EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithDenyPolicy_IsDeniedOnListQueues() in /tmp/tests/EmulatorComparison.Tests/Iam/IamPolicyTests.cs:line 52
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="91e969f6-c728-4812-bec2-cc9782886529" testId="ce3a49d3-4d82-a0b7-2ca3-3383ef51622a" testName="EmulatorComparison.Tests.Sqs.SqsTests.DelaySeconds_HidesMessageUntilDelayElapses" computerName="221edfc9af9b" duration="00:00:02.0187152" startTime="2026-11-12T20:04:33.0552610+00:00" endTime="2026-11-12T20:04:35.0739131+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="91e969f6-c728-4812-bec2-cc9782886529" />
+    <UnitTestResult executionId="2b8e18bf-6750-47c0-9356-e8cb08a3bb24" testId="f8cf07f4-ed3b-fa9e-ae07-aab31800b91d" testName="EmulatorComparison.Tests.Sqs.SqsTests.FifoQueue_DeduplicatesSameDeduplicationId" computerName="221edfc9af9b" duration="00:00:00.0050430" startTime="2026-11-12T20:04:38.0875756+00:00" endTime="2026-11-12T20:04:38.0927727+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2b8e18bf-6750-47c0-9356-e8cb08a3bb24" />
+    <UnitTestResult executionId="3dd862f9-1824-401e-bbe1-39612fb6789d" testId="16bc9ff4-6d1f-7ecf-124e-ca450bb9fee9" testName="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.DeleteSecret_WithRecoveryWindow_BlocksReadsUntilRestored" computerName="221edfc9af9b" duration="00:00:00.0085453" startTime="2026-11-12T20:04:28.9599665+00:00" endTime="2026-11-12T20:04:28.9685838+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3dd862f9-1824-401e-bbe1-39612fb6789d" />
+    <UnitTestResult executionId="c059c2bd-0e58-4dc1-8def-a1f86f896bc1" testId="193c9424-3e58-c8a8-176e-23d2dc1d9079" testName="EmulatorComparison.Tests.Validation.ValidationErrorTests.Sqs_ReceiveMoreThanTenMessages_IsRejected" computerName="221edfc9af9b" duration="00:00:00.0034208" startTime="2026-11-12T20:04:38.1040289+00:00" endTime="2026-11-12T20:04:38.1077443+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c059c2bd-0e58-4dc1-8def-a1f86f896bc1" />
+    <UnitTestResult executionId="6b93eae8-4ccc-42f4-a4d3-0b6f1dc99ea7" testId="4bac1577-2fc1-0596-028f-a0f36ad7bb77" testName="EmulatorComparison.Tests.S3.S3Tests.ListObjectsV2_WithPrefixAndDelimiter_GroupsCommonPrefixes" computerName="221edfc9af9b" duration="00:00:00.0158416" startTime="2026-11-12T20:04:28.4099440+00:00" endTime="2026-11-12T20:04:28.4259933+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6b93eae8-4ccc-42f4-a4d3-0b6f1dc99ea7" />
+    <UnitTestResult executionId="afb2e94a-2708-47df-ad91-d2310893f178" testId="5c041caf-d209-8d08-f6ac-a4d4be961e73" testName="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.ListSecrets_WithNameFilter_FindsSecret" computerName="221edfc9af9b" duration="00:00:00.0046332" startTime="2026-11-12T20:04:29.0003150+00:00" endTime="2026-11-12T20:04:29.0051633+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="afb2e94a-2708-47df-ad91-d2310893f178" />
+    <UnitTestResult executionId="5190cd21-05d0-46dc-9bb4-c04afc762c60" testId="e8b64ca1-a456-93dc-6f76-f324dc955d90" testName="EmulatorComparison.Tests.Sqs.SqsTests.CreateQueue_ThenGetQueueUrl_ReturnsSameUrl" computerName="221edfc9af9b" duration="00:00:00.0042241" startTime="2026-11-12T20:04:38.0929415+00:00" endTime="2026-11-12T20:04:38.0975651+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5190cd21-05d0-46dc-9bb4-c04afc762c60" />
+    <UnitTestResult executionId="f4bbfd5b-37ea-4f3c-a5dd-d767a4a7519a" testId="e6021689-1958-1f7d-dfcb-73456e63ea7b" testName="EmulatorComparison.Tests.S3.S3Tests.PresignedGetUrl_DownloadsObjectWithoutSdk" computerName="221edfc9af9b" duration="00:00:00.0071462" startTime="2026-11-12T20:04:28.4081483+00:00" endTime="2026-11-12T20:04:28.4097900+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f4bbfd5b-37ea-4f3c-a5dd-d767a4a7519a" />
+    <UnitTestResult executionId="8a59d996-38d8-4125-b59f-2bde40c9ef9d" testId="de78ea93-fa10-e372-fe54-56a7791e1d1c" testName="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.CreateSecret_WithExistingName_ThrowsResourceExists" computerName="221edfc9af9b" duration="00:00:00.0051992" startTime="2026-11-12T20:04:28.4371168+00:00" endTime="2026-11-12T20:04:28.4425042+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8a59d996-38d8-4125-b59f-2bde40c9ef9d" />
+    <UnitTestResult executionId="c87becb0-fe23-4bd0-9bde-48078e2058f0" testId="cac36ba6-86d6-aba1-25d9-9cc39d83ccf3" testName="EmulatorComparison.Tests.Validation.ValidationErrorTests.Sqs_DeleteMessageWithBogusReceiptHandle_ThrowsReceiptHandleIsInvalid" computerName="221edfc9af9b" duration="00:00:00.0036840" startTime="2026-11-12T20:04:38.1515687+00:00" endTime="2026-11-12T20:04:38.1555253+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c87becb0-fe23-4bd0-9bde-48078e2058f0" />
+    <UnitTestResult executionId="a164db2c-38dd-4bf9-8efb-6e7b711f01eb" testId="83d4f177-3fd9-a5d4-d784-516f7f200cee" testName="EmulatorComparison.Tests.Sqs.SqsTests.SendMessageBatch_DeliversAllEntries" computerName="221edfc9af9b" duration="00:00:00.0142797" startTime="2026-11-12T20:04:29.0053505+00:00" endTime="2026-11-12T20:04:29.0199367+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a164db2c-38dd-4bf9-8efb-6e7b711f01eb" />
+    <UnitTestResult executionId="dcb6827a-a452-4e59-8fe6-4c1a99ae5910" testId="c8d916d0-8e58-ee42-a724-34814f5e4d1e" testName="EmulatorComparison.Tests.S3.S3Tests.PutObject_ThenGetObject_RoundTripsBodyContentTypeAndMetadata" computerName="221edfc9af9b" duration="00:00:00.0733961" startTime="2026-11-12T20:04:28.1632024+00:00" endTime="2026-11-12T20:04:28.2370202+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dcb6827a-a452-4e59-8fe6-4c1a99ae5910" />
+    <UnitTestResult executionId="31859303-29fa-4d2b-a6f5-1f95f9bf11ac" testId="12fd12ef-79a6-8ca7-d775-9b1bbf19d671" testName="EmulatorComparison.Tests.S3.S3Tests.MultipartUpload_TwoParts_ProducesCombinedObject" computerName="221edfc9af9b" duration="00:00:00.1168649" startTime="2026-11-12T20:04:28.2372649+00:00" endTime="2026-11-12T20:04:28.3543522+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="31859303-29fa-4d2b-a6f5-1f95f9bf11ac" />
+    <UnitTestResult executionId="3ddc3be4-218f-4633-832c-6d6c2f5475e4" testId="69674167-059a-6327-7a5b-a3790cd77e1b" testName="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.CreateSecret_ThenGetSecretValue_ReturnsValueAsCurrent" computerName="221edfc9af9b" duration="00:00:00.0057576" startTime="2026-11-12T20:04:28.9687638+00:00" endTime="2026-11-12T20:04:28.9750828+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3ddc3be4-218f-4633-832c-6d6c2f5475e4" />
+    <UnitTestResult executionId="2a492186-10e3-4dd4-9420-859fa90824e7" testId="50a9765d-38ad-6bca-6ba9-cb79aae90e0c" testName="EmulatorComparison.Tests.Sqs.SqsTests.SendReceiveDelete_RoundTripsBodyAndAttributes" computerName="221edfc9af9b" duration="00:00:01.0128259" startTime="2026-11-12T20:04:29.0330008+00:00" endTime="2026-11-12T20:04:30.0462429+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2a492186-10e3-4dd4-9420-859fa90824e7" />
+    <UnitTestResult executionId="a1b1ae0a-1fd6-4880-9b19-53ba1ca892fb" testId="d5f9446a-796b-308d-7863-bfecf427acaf" testName="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.GetSecretValue_ForUnknownSecret_ThrowsResourceNotFound" computerName="221edfc9af9b" duration="00:00:00.0026032" startTime="2026-11-12T20:04:28.4426371+00:00" endTime="2026-11-12T20:04:28.4454457+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a1b1ae0a-1fd6-4880-9b19-53ba1ca892fb" />
+    <UnitTestResult executionId="0ce82b28-59fa-4263-a320-8122f442c6ea" testId="50afa462-8dfd-3dc5-c8c9-8cbe559b94b2" testName="EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithAllowPolicy_CanListQueues" computerName="221edfc9af9b" duration="00:00:00.0076041" startTime="2026-11-12T20:04:28.1617891+00:00" endTime="2026-11-12T20:04:28.1619917+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0ce82b28-59fa-4263-a320-8122f442c6ea" />
+    <UnitTestResult executionId="6af94fff-c232-4d21-9f2a-3fc07aeee53e" testId="810ced41-1ff2-0e28-d026-6f1c2b28987b" testName="EmulatorComparison.Tests.Sqs.SqsTests.RedrivePolicy_MovesMessageToDeadLetterQueueAfterMaxReceives" computerName="221edfc9af9b" duration="00:00:03.0128795" startTime="2026-11-12T20:04:35.0742318+00:00" endTime="2026-11-12T20:04:38.0872292+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6af94fff-c232-4d21-9f2a-3fc07aeee53e" />
+    <UnitTestResult executionId="80f86363-4dd3-4d27-ab67-d272011691a2" testId="2c4038a0-2273-fda6-18d2-8920642f84ff" testName="EmulatorComparison.Tests.Validation.ValidationErrorTests.S3_GetObjectFromMissingBucket_ThrowsNoSuchBucket" computerName="221edfc9af9b" duration="00:00:00.0023980" startTime="2026-11-12T20:04:38.1484795+00:00" endTime="2026-11-12T20:04:38.1514341+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="80f86363-4dd3-4d27-ab67-d272011691a2" />
+    <UnitTestResult executionId="8a7baf62-9a00-4e53-be1b-54bb9dce2105" testId="d5207eca-d571-6642-a938-0f002ccc6685" testName="EmulatorComparison.Tests.Sqs.SqsTests.VisibilityTimeout_HidesMessageThenMakesItVisibleAgain" computerName="221edfc9af9b" duration="00:00:03.0080569" startTime="2026-11-12T20:04:30.0465494+00:00" endTime="2026-11-12T20:04:33.0547805+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8a7baf62-9a00-4e53-be1b-54bb9dce2105" />
+    <UnitTestResult executionId="2b49b6fd-699d-40fe-85e0-1ed47b47dcfd" testId="1ff418d9-9cf0-845c-21fa-ae880692cd33" testName="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.DeleteSecret_ForceWithoutRecovery_EventuallyThrowsResourceNotFound" computerName="221edfc9af9b" duration="00:00:00.5138103" startTime="2026-11-12T20:04:28.4455681+00:00" endTime="2026-11-12T20:04:28.9597047+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2b49b6fd-699d-40fe-85e0-1ed47b47dcfd" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="EmulatorComparison.Tests.Sqs.SqsTests.SendReceiveDelete_RoundTripsBodyAndAttributes" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="50a9765d-38ad-6bca-6ba9-cb79aae90e0c">
+      <Execution id="2a492186-10e3-4dd4-9420-859fa90824e7" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Sqs.SqsTests" name="SendReceiveDelete_RoundTripsBodyAndAttributes" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.S3.S3Tests.PresignedGetUrl_DownloadsObjectWithoutSdk" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="e6021689-1958-1f7d-dfcb-73456e63ea7b">
+      <Execution id="f4bbfd5b-37ea-4f3c-a5dd-d767a4a7519a" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.S3.S3Tests" name="PresignedGetUrl_DownloadsObjectWithoutSdk" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.UpdateSecret_ChangesDescriptionAndValue" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="7f6885bb-9f45-dc93-5a52-6edd75382927">
+      <Execution id="fdd72ca5-848b-483c-aa46-3264d775addc" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests" name="UpdateSecret_ChangesDescriptionAndValue" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.S3.S3Tests.PresignedPutUrl_UploadsObjectWithoutSdk" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="36a1d88e-303a-5d07-83b0-026ce81c14e8">
+      <Execution id="77d8978c-e568-400f-81d8-02615e24b2c9" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.S3.S3Tests" name="PresignedPutUrl_UploadsObjectWithoutSdk" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.GetSecretValue_ForUnknownSecret_ThrowsResourceNotFound" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="d5f9446a-796b-308d-7863-bfecf427acaf">
+      <Execution id="a1b1ae0a-1fd6-4880-9b19-53ba1ca892fb" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests" name="GetSecretValue_ForUnknownSecret_ThrowsResourceNotFound" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.PutSecretValue_MovesOldVersionToPrevious" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="4e367d94-7ea2-7c23-a5bf-9207ebaf7abc">
+      <Execution id="378c6da6-4159-4a11-954e-d971ffdbc7dd" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests" name="PutSecretValue_MovesOldVersionToPrevious" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithAllowPolicy_CanListQueues" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="50afa462-8dfd-3dc5-c8c9-8cbe559b94b2">
+      <Execution id="0ce82b28-59fa-4263-a320-8122f442c6ea" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Iam.IamPolicyTests" name="UserWithAllowPolicy_CanListQueues" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Sqs.SqsTests.CreateQueue_ThenGetQueueUrl_ReturnsSameUrl" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="e8b64ca1-a456-93dc-6f76-f324dc955d90">
+      <Execution id="5190cd21-05d0-46dc-9bb4-c04afc762c60" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Sqs.SqsTests" name="CreateQueue_ThenGetQueueUrl_ReturnsSameUrl" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.S3.S3Tests.PutBucket_ThenListBuckets_IncludesBucket" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="c29ecbe6-0522-3f64-82e4-c303d8d250e3">
+      <Execution id="93b1ad6b-2eca-45fc-8744-856aeee40135" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.S3.S3Tests" name="PutBucket_ThenListBuckets_IncludesBucket" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Validation.ValidationErrorTests.Sqs_DeleteMessageWithBogusReceiptHandle_ThrowsReceiptHandleIsInvalid" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="cac36ba6-86d6-aba1-25d9-9cc39d83ccf3">
+      <Execution id="c87becb0-fe23-4bd0-9bde-48078e2058f0" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Validation.ValidationErrorTests" name="Sqs_DeleteMessageWithBogusReceiptHandle_ThrowsReceiptHandleIsInvalid" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.ListSecrets_WithNameFilter_FindsSecret" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="5c041caf-d209-8d08-f6ac-a4d4be961e73">
+      <Execution id="afb2e94a-2708-47df-ad91-d2310893f178" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests" name="ListSecrets_WithNameFilter_FindsSecret" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Sqs.SqsTests.DelaySeconds_HidesMessageUntilDelayElapses" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="ce3a49d3-4d82-a0b7-2ca3-3383ef51622a">
+      <Execution id="91e969f6-c728-4812-bec2-cc9782886529" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Sqs.SqsTests" name="DelaySeconds_HidesMessageUntilDelayElapses" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.CreateSecret_WithExistingName_ThrowsResourceExists" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="de78ea93-fa10-e372-fe54-56a7791e1d1c">
+      <Execution id="8a59d996-38d8-4125-b59f-2bde40c9ef9d" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests" name="CreateSecret_WithExistingName_ThrowsResourceExists" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.S3.S3Tests.ListObjectsV2_WithPrefixAndDelimiter_GroupsCommonPrefixes" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="4bac1577-2fc1-0596-028f-a0f36ad7bb77">
+      <Execution id="6b93eae8-4ccc-42f4-a4d3-0b6f1dc99ea7" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.S3.S3Tests" name="ListObjectsV2_WithPrefixAndDelimiter_GroupsCommonPrefixes" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Sqs.SqsTests.VisibilityTimeout_HidesMessageThenMakesItVisibleAgain" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="d5207eca-d571-6642-a938-0f002ccc6685">
+      <Execution id="8a7baf62-9a00-4e53-be1b-54bb9dce2105" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Sqs.SqsTests" name="VisibilityTimeout_HidesMessageThenMakesItVisibleAgain" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.ManualRotationSteps_PendingVersionPromotedToCurrent" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="c749b2b2-706a-f7d4-0f1c-4a6769306123">
+      <Execution id="3f061ca0-8485-4944-a2c2-98ca31f5c0e3" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests" name="ManualRotationSteps_PendingVersionPromotedToCurrent" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.S3.S3Tests.DeleteObject_ThenGetObject_ThrowsNoSuchKey" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="4026bfe1-bdf5-abd6-a765-d281589f0ad8">
+      <Execution id="fbb7d66d-d5c5-46a0-975d-811b12f181ba" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.S3.S3Tests" name="DeleteObject_ThenGetObject_ThrowsNoSuchKey" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.DeleteSecret_ForceWithoutRecovery_EventuallyThrowsResourceNotFound" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="1ff418d9-9cf0-845c-21fa-ae880692cd33">
+      <Execution id="2b49b6fd-699d-40fe-85e0-1ed47b47dcfd" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests" name="DeleteSecret_ForceWithoutRecovery_EventuallyThrowsResourceNotFound" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.DeleteSecret_WithRecoveryWindow_BlocksReadsUntilRestored" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="16bc9ff4-6d1f-7ecf-124e-ca450bb9fee9">
+      <Execution id="3dd862f9-1824-401e-bbe1-39612fb6789d" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests" name="DeleteSecret_WithRecoveryWindow_BlocksReadsUntilRestored" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Sqs.SqsTests.ChangeMessageVisibility_ToZero_ReleasesMessageImmediately" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="65e6c067-1486-91f6-5c6c-26e0ef19e44c">
+      <Execution id="22813736-6738-4be9-af26-24f1a979f7bf" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Sqs.SqsTests" name="ChangeMessageVisibility_ToZero_ReleasesMessageImmediately" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Sqs.SqsTests.FifoQueue_DeduplicatesSameDeduplicationId" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="f8cf07f4-ed3b-fa9e-ae07-aab31800b91d">
+      <Execution id="2b8e18bf-6750-47c0-9356-e8cb08a3bb24" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Sqs.SqsTests" name="FifoQueue_DeduplicatesSameDeduplicationId" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.S3.S3Tests.DeleteBucket_WhenNotEmpty_ThrowsBucketNotEmpty" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="460f9404-af13-6003-aab3-5fc600227c0a">
+      <Execution id="5152dac2-6164-4be6-8bed-97478714b5f9" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.S3.S3Tests" name="DeleteBucket_WhenNotEmpty_ThrowsBucketNotEmpty" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Validation.ValidationErrorTests.S3_GetObjectFromMissingBucket_ThrowsNoSuchBucket" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="2c4038a0-2273-fda6-18d2-8920642f84ff">
+      <Execution id="80f86363-4dd3-4d27-ab67-d272011691a2" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Validation.ValidationErrorTests" name="S3_GetObjectFromMissingBucket_ThrowsNoSuchBucket" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Validation.ValidationErrorTests.S3_CompleteMultipartWithTooSmallFirstPart_ThrowsEntityTooSmall" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="29cee58e-52f2-1c05-322a-cd7f57acd804">
+      <Execution id="193e21df-99c8-448b-942b-a5746aaf7ff6" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Validation.ValidationErrorTests" name="S3_CompleteMultipartWithTooSmallFirstPart_ThrowsEntityTooSmall" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.S3.S3Tests.PutObject_ThenGetObject_RoundTripsBodyContentTypeAndMetadata" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="c8d916d0-8e58-ee42-a724-34814f5e4d1e">
+      <Execution id="dcb6827a-a452-4e59-8fe6-4c1a99ae5910" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.S3.S3Tests" name="PutObject_ThenGetObject_RoundTripsBodyContentTypeAndMetadata" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Validation.ValidationErrorTests.Sqs_ReceiveMoreThanTenMessages_IsRejected" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="193c9424-3e58-c8a8-176e-23d2dc1d9079">
+      <Execution id="c059c2bd-0e58-4dc1-8def-a1f86f896bc1" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Validation.ValidationErrorTests" name="Sqs_ReceiveMoreThanTenMessages_IsRejected" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.S3.S3Tests.MultipartUpload_TwoParts_ProducesCombinedObject" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="12fd12ef-79a6-8ca7-d775-9b1bbf19d671">
+      <Execution id="31859303-29fa-4d2b-a6f5-1f95f9bf11ac" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.S3.S3Tests" name="MultipartUpload_TwoParts_ProducesCombinedObject" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithDenyPolicy_IsDeniedOnListQueues" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="08fe5412-dcad-4b0d-a3a9-b1f33f297d30">
+      <Execution id="e1338fc4-f860-4018-84f6-5875fb135dae" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Iam.IamPolicyTests" name="UserWithDenyPolicy_IsDeniedOnListQueues" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Validation.ValidationErrorTests.SecretsManager_CreateWithStringAndBinary_IsRejected" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="740f2d4e-6746-8941-dfe4-48f9a9501046">
+      <Execution id="2e9c0cc0-3c8a-4537-b7e5-e131b1a77a44" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Validation.ValidationErrorTests" name="SecretsManager_CreateWithStringAndBinary_IsRejected" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Validation.ValidationErrorTests.S3_PutBucketWithInvalidName_ThrowsInvalidBucketName" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="642741df-3be7-abae-eb69-8f680a1e8579">
+      <Execution id="7933ad73-cab1-45d5-a939-7f45475ffea1" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Validation.ValidationErrorTests" name="S3_PutBucketWithInvalidName_ThrowsInvalidBucketName" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Sqs.SqsTests.DeleteQueue_ThenGetQueueUrl_ThrowsQueueDoesNotExist" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="4c3bd701-5a1a-a526-270c-bba49e9f09d4">
+      <Execution id="3ca8e573-badb-42c5-9f28-f7e459cd7297" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Sqs.SqsTests" name="DeleteQueue_ThenGetQueueUrl_ThrowsQueueDoesNotExist" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Sqs.SqsTests.SendMessageBatch_DeliversAllEntries" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="83d4f177-3fd9-a5d4-d784-516f7f200cee">
+      <Execution id="a164db2c-38dd-4bf9-8efb-6e7b711f01eb" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Sqs.SqsTests" name="SendMessageBatch_DeliversAllEntries" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.Sqs.SqsTests.RedrivePolicy_MovesMessageToDeadLetterQueueAfterMaxReceives" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="810ced41-1ff2-0e28-d026-6f1c2b28987b">
+      <Execution id="6af94fff-c232-4d21-9f2a-3fc07aeee53e" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.Sqs.SqsTests" name="RedrivePolicy_MovesMessageToDeadLetterQueueAfterMaxReceives" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests.CreateSecret_ThenGetSecretValue_ReturnsValueAsCurrent" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="69674167-059a-6327-7a5b-a3790cd77e1b">
+      <Execution id="3ddc3be4-218f-4633-832c-6d6c2f5475e4" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.SecretsManager.SecretsManagerTests" name="CreateSecret_ThenGetSecretValue_ReturnsValueAsCurrent" />
+    </UnitTest>
+    <UnitTest name="EmulatorComparison.Tests.S3.S3Tests.CopyObject_DuplicatesContentUnderNewKey" storage="/tmp/tests/emulatorcomparison.tests/bin/debug/net10.0/emulatorcomparison.tests.dll" id="c478ed10-7cc3-14d5-9224-883c308e292d">
+      <Execution id="f7088169-79af-4900-b555-cc187fbdd0e5" />
+      <TestMethod codeBase="/tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="EmulatorComparison.Tests.S3.S3Tests" name="CopyObject_DuplicatesContentUnderNewKey" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="c749b2b2-706a-f7d4-0f1c-4a6769306123" executionId="3f061ca0-8485-4944-a2c2-98ca31f5c0e3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="460f9404-af13-6003-aab3-5fc600227c0a" executionId="5152dac2-6164-4be6-8bed-97478714b5f9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7f6885bb-9f45-dc93-5a52-6edd75382927" executionId="fdd72ca5-848b-483c-aa46-3264d775addc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="642741df-3be7-abae-eb69-8f680a1e8579" executionId="7933ad73-cab1-45d5-a939-7f45475ffea1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="29cee58e-52f2-1c05-322a-cd7f57acd804" executionId="193e21df-99c8-448b-942b-a5746aaf7ff6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="65e6c067-1486-91f6-5c6c-26e0ef19e44c" executionId="22813736-6738-4be9-af26-24f1a979f7bf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4c3bd701-5a1a-a526-270c-bba49e9f09d4" executionId="3ca8e573-badb-42c5-9f28-f7e459cd7297" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="36a1d88e-303a-5d07-83b0-026ce81c14e8" executionId="77d8978c-e568-400f-81d8-02615e24b2c9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4e367d94-7ea2-7c23-a5bf-9207ebaf7abc" executionId="378c6da6-4159-4a11-954e-d971ffdbc7dd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c29ecbe6-0522-3f64-82e4-c303d8d250e3" executionId="93b1ad6b-2eca-45fc-8744-856aeee40135" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c478ed10-7cc3-14d5-9224-883c308e292d" executionId="f7088169-79af-4900-b555-cc187fbdd0e5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="740f2d4e-6746-8941-dfe4-48f9a9501046" executionId="2e9c0cc0-3c8a-4537-b7e5-e131b1a77a44" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4026bfe1-bdf5-abd6-a765-d281589f0ad8" executionId="fbb7d66d-d5c5-46a0-975d-811b12f181ba" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="08fe5412-dcad-4b0d-a3a9-b1f33f297d30" executionId="e1338fc4-f860-4018-84f6-5875fb135dae" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ce3a49d3-4d82-a0b7-2ca3-3383ef51622a" executionId="91e969f6-c728-4812-bec2-cc9782886529" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f8cf07f4-ed3b-fa9e-ae07-aab31800b91d" executionId="2b8e18bf-6750-47c0-9356-e8cb08a3bb24" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="16bc9ff4-6d1f-7ecf-124e-ca450bb9fee9" executionId="3dd862f9-1824-401e-bbe1-39612fb6789d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="193c9424-3e58-c8a8-176e-23d2dc1d9079" executionId="c059c2bd-0e58-4dc1-8def-a1f86f896bc1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4bac1577-2fc1-0596-028f-a0f36ad7bb77" executionId="6b93eae8-4ccc-42f4-a4d3-0b6f1dc99ea7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5c041caf-d209-8d08-f6ac-a4d4be961e73" executionId="afb2e94a-2708-47df-ad91-d2310893f178" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e8b64ca1-a456-93dc-6f76-f324dc955d90" executionId="5190cd21-05d0-46dc-9bb4-c04afc762c60" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e6021689-1958-1f7d-dfcb-73456e63ea7b" executionId="f4bbfd5b-37ea-4f3c-a5dd-d767a4a7519a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="de78ea93-fa10-e372-fe54-56a7791e1d1c" executionId="8a59d996-38d8-4125-b59f-2bde40c9ef9d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cac36ba6-86d6-aba1-25d9-9cc39d83ccf3" executionId="c87becb0-fe23-4bd0-9bde-48078e2058f0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="83d4f177-3fd9-a5d4-d784-516f7f200cee" executionId="a164db2c-38dd-4bf9-8efb-6e7b711f01eb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c8d916d0-8e58-ee42-a724-34814f5e4d1e" executionId="dcb6827a-a452-4e59-8fe6-4c1a99ae5910" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="12fd12ef-79a6-8ca7-d775-9b1bbf19d671" executionId="31859303-29fa-4d2b-a6f5-1f95f9bf11ac" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="69674167-059a-6327-7a5b-a3790cd77e1b" executionId="3ddc3be4-218f-4633-832c-6d6c2f5475e4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="50a9765d-38ad-6bca-6ba9-cb79aae90e0c" executionId="2a492186-10e3-4dd4-9420-859fa90824e7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d5f9446a-796b-308d-7863-bfecf427acaf" executionId="a1b1ae0a-1fd6-4880-9b19-53ba1ca892fb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="50afa462-8dfd-3dc5-c8c9-8cbe559b94b2" executionId="0ce82b28-59fa-4263-a320-8122f442c6ea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="810ced41-1ff2-0e28-d026-6f1c2b28987b" executionId="6af94fff-c232-4d21-9f2a-3fc07aeee53e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2c4038a0-2273-fda6-18d2-8920642f84ff" executionId="80f86363-4dd3-4d27-ab67-d272011691a2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d5207eca-d571-6642-a938-0f002ccc6685" executionId="8a7baf62-9a00-4e53-be1b-54bb9dce2105" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1ff418d9-9cf0-845c-21fa-ae880692cd33" executionId="2b49b6fd-699d-40fe-85e0-1ed47b47dcfd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="35" executed="35" passed="34" failed="1" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v4.0.1+0f7d528729 (64-bit .NET 10.0.15)
+[xUnit.net 00:00:00.04]   Discovering: EmulatorComparison.Tests
+[xUnit.net 00:00:00.07]   Discovered:  EmulatorComparison.Tests
+[xUnit.net 00:00:00.09]   Starting:    EmulatorComparison.Tests
+[xUnit.net 00:00:00.32]       Assert.ThrowsAny() Failure: No exception was thrown
+[xUnit.net 00:00:00.32]       Expected: typeof(Amazon.SQS.AmazonSQSException)
+[xUnit.net 00:00:00.32]       Stack Trace:
+[xUnit.net 00:00:00.32]         /tmp/tests/EmulatorComparison.Tests/Iam/IamPolicyTests.cs(52,0): at EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithDenyPolicy_IsDeniedOnListQueues()
+[xUnit.net 00:00:00.32]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:10.33]   Finished:    EmulatorComparison.Tests
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="221edfc9af9b" outcome="Error" timestamp="2026-11-12T20:04:28.1550421+00:00">
+        <Text>[xUnit.net 00:00:00.32]     EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithDenyPolicy_IsDeniedOnListQueues [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

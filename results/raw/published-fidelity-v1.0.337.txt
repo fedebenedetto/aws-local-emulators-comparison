@@ -1,0 +1,5 @@
+source: scores.json.gz of release v1.0.337, commit 7394251eefd071b8c239bc91125495753c22c75a scoredAt 2026-11-12T16:30:28.682801+00:00
+all units: {'fail': 17509, 'pass': 25956, 'skipped': 83}
+com.amazonaws.sqs#AmazonSQS | single-service units: {'pass': 299, 'fail': 36} | units touching it: {'pass': 1059, 'fail': 467, 'skipped': 10}
+com.amazonaws.s3#AmazonS3 | single-service units: {'fail': 211, 'pass': 1015} | units touching it: {'fail': 924, 'pass': 1904, 'skipped': 17}
+com.amazonaws.secretsmanager#secretsmanager | single-service units: {'pass': 174, 'fail': 46} | units touching it: {'pass': 302, 'fail': 141, 'skipped': 1}

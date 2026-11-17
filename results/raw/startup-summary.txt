@@ -1,0 +1,3 @@
+floci n 30 median 476.5 p25 330.25 p75 1399.25 min 246 max 3126
+aws-emulator n 30 median 618.5 p25 451.25 p75 1298.5 min 297 max 3538
+aws-emulator distinct certificates 30 distinct access keys 30 of 30 starts

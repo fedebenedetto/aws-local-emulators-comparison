@@ -1,0 +1,21 @@
+aws-emulator-run1.trx: 34/35 (SQS 11/11, S3 12/12, Secrets Manager 10/10, IAM 1/2)
+    FAIL UserWithDenyPolicy_IsDeniedOnListQueues: Assert.ThrowsAny() Failure: No exception was thrown
+aws-emulator-run2.trx: 34/35 (SQS 11/11, S3 12/12, Secrets Manager 10/10, IAM 1/2)
+    FAIL UserWithDenyPolicy_IsDeniedOnListQueues: Assert.ThrowsAny() Failure: No exception was thrown
+aws-emulator-run3.trx: 34/35 (SQS 11/11, S3 12/12, Secrets Manager 10/10, IAM 1/2)
+    FAIL UserWithDenyPolicy_IsDeniedOnListQueues: Assert.ThrowsAny() Failure: No exception was thrown
+aws-emulator-sslcertfile-linux.trx: 34/35 (SQS 11/11, S3 12/12, Secrets Manager 10/10, IAM 1/2)
+    FAIL UserWithDenyPolicy_IsDeniedOnListQueues: Assert.ThrowsAny() Failure: No exception was thrown
+aws-emulator-sslcertfile-macos.trx: 0/35 (SQS 0/11, S3 0/12, Secrets Manager 0/10, IAM 0/2)
+    35 failures, first: FAIL PutBucket_ThenListBuckets_IncludesBucket: System.Net.Http.HttpRequestException : The SSL connection could not be established, see inner exception.
+floci-iam-enforcement.trx: 34/35 (SQS 11/11, S3 11/12, Secrets Manager 10/10, IAM 2/2)
+    FAIL S3_PutBucketWithInvalidName_ThrowsInvalidBucketName: Assert.ThrowsAny() Failure: No exception was thrown
+floci-run1.trx: 33/35 (SQS 11/11, S3 11/12, Secrets Manager 10/10, IAM 1/2)
+    FAIL S3_PutBucketWithInvalidName_ThrowsInvalidBucketName: Assert.ThrowsAny() Failure: No exception was thrown
+    FAIL UserWithDenyPolicy_IsDeniedOnListQueues: Assert.ThrowsAny() Failure: No exception was thrown
+floci-run2.trx: 33/35 (SQS 11/11, S3 11/12, Secrets Manager 10/10, IAM 1/2)
+    FAIL S3_PutBucketWithInvalidName_ThrowsInvalidBucketName: Assert.ThrowsAny() Failure: No exception was thrown
+    FAIL UserWithDenyPolicy_IsDeniedOnListQueues: Assert.ThrowsAny() Failure: No exception was thrown
+floci-run3.trx: 33/35 (SQS 11/11, S3 11/12, Secrets Manager 10/10, IAM 1/2)
+    FAIL UserWithDenyPolicy_IsDeniedOnListQueues: Assert.ThrowsAny() Failure: No exception was thrown
+    FAIL S3_PutBucketWithInvalidName_ThrowsInvalidBucketName: Assert.ThrowsAny() Failure: No exception was thrown

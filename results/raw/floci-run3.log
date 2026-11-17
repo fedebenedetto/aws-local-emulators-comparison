@@ -1,0 +1,28 @@
+  Determining projects to restore...
+  Todos los proyectos están actualizados para la restauración.
+~/.dotnet/sdk/10.0.100-rc.1.25451.107/Sdks/Microsoft.NET.Sdk/targets/Microsoft.NET.RuntimeIdentifierInference.targets(345,5): message NETSDK1057: Está usando una versión preliminar de .NET. Visite: https://aka.ms/dotnet-support-policy [<repo>/tests/EmulatorComparison.Tests/EmulatorComparison.Tests.csproj]
+  EmulatorComparison.Tests -> <repo>/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll
+Serie de pruebas para <repo>/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll (.NETCoreApp,Version=v10.0)
+Versión 18.0.0-preview-25451-107 (arm64) de VSTest
+
+Iniciando la ejecución de pruebas, espere...
+1 archivos de prueba en total coincidieron con el patrón especificado.
+[xUnit.net 00:00:00.18]     EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithDenyPolicy_IsDeniedOnListQueues [FAIL]
+  Con error EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithDenyPolicy_IsDeniedOnListQueues [83 ms]
+  Mensaje de error:
+   Assert.ThrowsAny() Failure: No exception was thrown
+Expected: typeof(Amazon.SQS.AmazonSQSException)
+  Seguimiento de la pila:
+     at EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithDenyPolicy_IsDeniedOnListQueues() in <repo>/tests/EmulatorComparison.Tests/Iam/IamPolicyTests.cs:line 52
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:09.73]     EmulatorComparison.Tests.Validation.ValidationErrorTests.S3_PutBucketWithInvalidName_ThrowsInvalidBucketName [FAIL]
+  Con error EmulatorComparison.Tests.Validation.ValidationErrorTests.S3_PutBucketWithInvalidName_ThrowsInvalidBucketName [3 ms]
+  Mensaje de error:
+   Assert.ThrowsAny() Failure: No exception was thrown
+Expected: typeof(Amazon.S3.AmazonS3Exception)
+  Seguimiento de la pila:
+     at EmulatorComparison.Tests.Validation.ValidationErrorTests.S3_PutBucketWithInvalidName_ThrowsInvalidBucketName() in <repo>/tests/EmulatorComparison.Tests/Validation/ValidationErrorTests.cs:line 67
+--- End of stack trace from previous location ---
+Archivo de resultados: <repo>/results/raw/floci-run3.trx
+
+Con error! - Con error:     2, Superado:    33, Omitido:     0, Total:    35, Duración: 9 s - EmulatorComparison.Tests.dll (net10.0)

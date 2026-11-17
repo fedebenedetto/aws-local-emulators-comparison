@@ -1,0 +1,10 @@
+== floci: create-bucket Invalid_Bucket_5437
+{
+    "Location": "/Invalid_Bucket_5437"
+}
+exit=0
+Invalid_Bucket_5437
+== aws-emulator: create-bucket Invalid_Bucket_5437
+
+An error occurred (InvalidBucketName) when calling the CreateBucket operation: The specified bucket is not valid.
+exit=254

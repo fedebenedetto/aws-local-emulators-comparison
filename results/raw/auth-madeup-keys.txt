@@ -1,0 +1,7 @@
+== floci with made-up keys
+0
+exit=0
+== aws-emulator with made-up keys
+
+An error occurred (AccessDenied) when calling the ListQueues operation: Sign the request with the emulator credentials
+exit=254

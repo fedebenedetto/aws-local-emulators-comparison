@@ -1,0 +1,38 @@
+=== floci, default storage
+-- before restart
+buckets: 1
+objects in restart-bucket: 1
+queues: 1
+secrets: 1
+-- after restart
+buckets: 0
+objects in restart-bucket: An error occurred (NoSuchBucket) when calling the ListObjectsV2 operation: The specified bucket does not exist.
+queues: 0
+secrets: 0
+=== floci, FLOCI_STORAGE_MODE=persistent on a docker volume
+-- before restart
+buckets: 1
+objects in restart-bucket: 1
+queues: 1
+secrets: 1
+-- after restart
+buckets: 1
+objects in restart-bucket: 1
+queues: 1
+secrets: 1
+=== aws-emulator
+-- before restart
+buckets: 1
+objects in restart-bucket: 1
+queues: 1
+secrets: 1
+files left after clean stop: 0
+-- after restart
+buckets: 0
+objects in restart-bucket: An error occurred (NoSuchBucket) when calling the ListObjectsV2 operation: The specified bucket does not exist
+queues: 0
+secrets: 0
+-- after restart, with the credentials of the previous run
+An error occurred (AccessDenied) when calling the ListQueues operation: Sign the request with the emulator credentials
+-- after restart, with the certificate of the previous run
+SSL validation failed for https://127.0.0.1:9297/ [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1032)

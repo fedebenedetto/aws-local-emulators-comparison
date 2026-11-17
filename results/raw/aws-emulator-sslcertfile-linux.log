@@ -1,0 +1,53 @@
+Unable to find image 'mcr.microsoft.com/dotnet/sdk:10.0' locally
+10.0: Pulling from dotnet/sdk
+604319631810: Pulling fs layer
+d27a166f7154: Pulling fs layer
+fd973353fd08: Pulling fs layer
+33cd01145e66: Pulling fs layer
+d54050ba83ce: Pulling fs layer
+43cd7bb95c78: Pulling fs layer
+38651941f241: Pulling fs layer
+5a8ad9a160f1: Pulling fs layer
+a0fd64a71b81: Pulling fs layer
+47526e32734a: Pulling fs layer
+4d7a8812da23: Pulling fs layer
+47526e32734a: Download complete
+33cd01145e66: Download complete
+a0fd64a71b81: Download complete
+d27a166f7154: Download complete
+4d7a8812da23: Download complete
+d54050ba83ce: Download complete
+5a8ad9a160f1: Download complete
+604319631810: Download complete
+d54050ba83ce: Pull complete
+47526e32734a: Pull complete
+5a8ad9a160f1: Pull complete
+fd973353fd08: Download complete
+fd973353fd08: Pull complete
+a0fd64a71b81: Pull complete
+d27a166f7154: Pull complete
+38651941f241: Download complete
+38651941f241: Pull complete
+43cd7bb95c78: Download complete
+33cd01145e66: Pull complete
+604319631810: Pull complete
+43cd7bb95c78: Pull complete
+4d7a8812da23: Pull complete
+Digest: sha256:fe0fd4e93bd2fbb47c883b7a6369e5c8d3db8bf01cdc5981f6ee35fbdf3ff4fb
+Status: Downloaded newer image for mcr.microsoft.com/dotnet/sdk:10.0
+  Determining projects to restore...
+  Restored /tmp/tests/EmulatorComparison.Tests/EmulatorComparison.Tests.csproj (in 2.71 sec).
+  EmulatorComparison.Tests -> /tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll
+Test run for /tmp/tests/EmulatorComparison.Tests/bin/Debug/net10.0/EmulatorComparison.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.32]     EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithDenyPolicy_IsDeniedOnListQueues [FAIL]
+  Failed EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithDenyPolicy_IsDeniedOnListQueues [207 ms]
+  Error Message:
+   Assert.ThrowsAny() Failure: No exception was thrown
+Expected: typeof(Amazon.SQS.AmazonSQSException)
+  Stack Trace:
+     at EmulatorComparison.Tests.Iam.IamPolicyTests.UserWithDenyPolicy_IsDeniedOnListQueues() in /tmp/tests/EmulatorComparison.Tests/Iam/IamPolicyTests.cs:line 52
+--- End of stack trace from previous location ---
+Results File: /out/aws-emulator-sslcertfile-linux.trx
+
+Failed!  - Failed:     1, Passed:    34, Skipped:     0, Total:    35, Duration: 10 s - EmulatorComparison.Tests.dll (net10.0)

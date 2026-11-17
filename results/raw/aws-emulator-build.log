@@ -1,0 +1,54 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 558B done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for public.ecr.aws/amazonlinux/amazonlinux:2023-minimal
+#2 DONE 2.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM public.ecr.aws/amazonlinux/amazonlinux:2023-minimal@sha256:61cf86a8168c2e0b8fc6b6badaac64968044c947718508d88fac06e61a596e6d
+#4 resolve public.ecr.aws/amazonlinux/amazonlinux:2023-minimal@sha256:61cf86a8168c2e0b8fc6b6badaac64968044c947718508d88fac06e61a596e6d 0.0s done
+#4 sha256:b3de7790324e874a0cb79f4fe890918e911d03ec25f0b2c57ee049b6695c259b 0B / 36.20MB 0.2s
+#4 sha256:b3de7790324e874a0cb79f4fe890918e911d03ec25f0b2c57ee049b6695c259b 6.29MB / 36.20MB 0.5s
+#4 sha256:b3de7790324e874a0cb79f4fe890918e911d03ec25f0b2c57ee049b6695c259b 13.63MB / 36.20MB 0.6s
+#4 sha256:b3de7790324e874a0cb79f4fe890918e911d03ec25f0b2c57ee049b6695c259b 26.21MB / 36.20MB 0.8s
+#4 sha256:b3de7790324e874a0cb79f4fe890918e911d03ec25f0b2c57ee049b6695c259b 36.20MB / 36.20MB 0.9s
+#4 sha256:b3de7790324e874a0cb79f4fe890918e911d03ec25f0b2c57ee049b6695c259b 36.20MB / 36.20MB 1.0s done
+#4 extracting sha256:b3de7790324e874a0cb79f4fe890918e911d03ec25f0b2c57ee049b6695c259b
+#4 extracting sha256:b3de7790324e874a0cb79f4fe890918e911d03ec25f0b2c57ee049b6695c259b 0.5s done
+#4 DONE 1.6s
+
+#5 [2/3] ADD https://downloads.aws.com/aws-emulator/packages/aws-emulator/LTS/latest/aws-emulator-aarch64.rpm /tmp/aws-emulator.rpm
+#5 DONE 3.4s
+
+#5 [2/3] ADD https://downloads.aws.com/aws-emulator/packages/aws-emulator/LTS/latest/aws-emulator-aarch64.rpm /tmp/aws-emulator.rpm
+#5 DONE 3.4s
+
+#6 [2/3] ADD https://downloads.aws.com/aws-emulator/packages/aws-emulator/LTS/latest/aws-emulator-aarch64.rpm /tmp/aws-emulator.rpm
+#6 DONE 1.2s
+
+#7 [3/3] RUN rpm -i /tmp/aws-emulator.rpm && rm /tmp/aws-emulator.rpm     && mkdir -p /home/emulator && chown 1000 /home/emulator
+#7 0.260 warning: /tmp/aws-emulator.rpm: Header V4 RSA/SHA512 Signature, key ID d940f624: NOKEY
+#7 DONE 11.8s
+
+#8 exporting to image
+#8 exporting layers
+#8 exporting layers 17.0s done
+#8 exporting manifest sha256:c6ea425b77ccb3da9edd217ee32fb7cfaa26c6d98bd78b270639a393a3ed5345
+#8 exporting manifest sha256:c6ea425b77ccb3da9edd217ee32fb7cfaa26c6d98bd78b270639a393a3ed5345 0.0s done
+#8 exporting config sha256:9bb0268d1f671e417cbaa318b3ffa37f7ff88ff16c211e1cc7f07058fd3ff376 0.0s done
+#8 exporting attestation manifest sha256:03d3ba005cfb399292c7a86215003427230c57d04898e693a6a55bdfc413367d 0.0s done
+#8 exporting manifest list sha256:5b209b336d9ef723e0632fb3863369764ee4af521315ab798722e94a818708ca 0.0s done
+#8 naming to docker.io/library/aws-emulator-local:latest
+#8 naming to docker.io/library/aws-emulator-local:latest done
+#8 unpacking to docker.io/library/aws-emulator-local:latest
+#8 unpacking to docker.io/library/aws-emulator-local:latest 6.0s done
+#8 DONE 23.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/y8jd9617bpxgc7jg4i1wi3nwl
+build_exit=0 seconds=44

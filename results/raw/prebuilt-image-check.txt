@@ -1,0 +1,8 @@
+== pull aws-emulator
+exit=1
+== pull amazon/aws-emulator
+exit=1
+== pull public.ecr.aws/aws/aws-emulator
+exit=1
+== pull public.ecr.aws/aws-emulator/aws-emulator
+exit=1
