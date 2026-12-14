@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Runs the whole suite against one emulator, which must already be running.
-# Usage: scripts/run-tests.sh floci|aws-emulator [label]
+# Usage: scripts/run-tests.sh floci|aws-emulator|ministack [label]
 source "$(dirname "$0")/common.sh"
 
 target="$1"
@@ -8,6 +8,10 @@ label="${2:-$target}"
 case "$target" in
   floci)
     export EMULATOR_NAME=floci EMULATOR_ENDPOINT_URL="$FLOCI_ENDPOINT"
+    unset EMULATOR_CREDENTIALS_FILE EMULATOR_CA_FILE
+    ;;
+  ministack)
+    export EMULATOR_NAME=ministack EMULATOR_ENDPOINT_URL="$MINISTACK_ENDPOINT"
     unset EMULATOR_CREDENTIALS_FILE EMULATOR_CA_FILE
     ;;
   aws-emulator)

@@ -1,0 +1,9 @@
+# Ministack image used on 2026-12-14
+image: ministackorg/ministack@sha256:6399e034469c01f0fe18149a79f0de2129dc1b2a40f59d42462ae2b85b2416f0
+tags pointing at this digest on Docker Hub (2026-12-14): 1.6.1, 1.6, latest
+architecture: arm64
+label org.opencontainers.image.version: 1.6.1
+label org.opencontainers.image.revision: b7f7a26e88a45fcc438ec2acb7c94767f8f9143b
+MINISTACK_VERSION=1.6.1
+/_ministack/health with default settings: version 1.6.1, auth disabled, edition light
+/_ministack/health with AUTH=true: auth enabled

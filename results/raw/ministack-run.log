@@ -1,0 +1,12 @@
+# Ministack session, 2026-12-14. One instance, three consecutive runs, then one run with AUTH=true.
+== ministack-run1
+Con error! - Con error:     2, Superado:    33, Omitido:     0, Total:    35, Duración: 10 s - EmulatorComparison.Tests.dll (net10.0)
+== ministack-run2
+Con error! - Con error:     2, Superado:    33, Omitido:     0, Total:    35, Duración: 9 s - EmulatorComparison.Tests.dll (net10.0)
+== ministack-run3
+Con error! - Con error:     2, Superado:    33, Omitido:     0, Total:    35, Duración: 9 s - EmulatorComparison.Tests.dll (net10.0)
+== ministack-iam-enforcement
+Con error! - Con error:     1, Superado:    34, Omitido:     0, Total:    35, Duración: 10 s - EmulatorComparison.Tests.dll (net10.0)
+== startup (EMULATORS="floci ministack" scripts/measure-startup.sh 30 startup-2026-12-14)
+floci n 30 median 277.5 p25 268.5 p75 289.0 min 228 max 352
+ministack n 30 median 1147.0 p25 1122.25 p75 1166.25 min 1015 max 1285

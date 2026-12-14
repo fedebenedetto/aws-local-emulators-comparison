@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Shared settings for both emulators. Ports avoid 4566 on purpose (often taken by another local stack).
+# Shared settings for all three emulators. Ports avoid 4566 on purpose (often taken by another local stack).
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -18,6 +18,11 @@ AWS_EMULATOR_ENDPOINT="https://127.0.0.1:$AWS_EMULATOR_PORT"
 AWS_EMULATOR_HOME="$STATE_DIR/home"
 AWS_EMULATOR_FILES="$AWS_EMULATOR_HOME/.aws/emulator/$AWS_EMULATOR_PORT"
 
+MINISTACK_IMAGE="ministackorg/ministack@sha256:6399e034469c01f0fe18149a79f0de2129dc1b2a40f59d42462ae2b85b2416f0" # 1.6.1
+MINISTACK_CONTAINER="cmp-ministack"
+MINISTACK_PORT=4598
+MINISTACK_ENDPOINT="http://127.0.0.1:$MINISTACK_PORT"
+
 mkdir -p "$RAW_DIR" "$AWS_EMULATOR_HOME/.aws/emulator"
 
 start_floci() {
@@ -34,6 +39,12 @@ start_aws_emulator() {
     "$AWS_EMULATOR_IMAGE" -p "$AWS_EMULATOR_PORT" --telemetry off "$@" >/dev/null
 }
 
+start_ministack() {
+  # Default image settings. Returned QueueUrls already follow the request's Host header, so no base URL is set.
+  docker run -d --rm --name "$MINISTACK_CONTAINER" -p "127.0.0.1:$MINISTACK_PORT:4566" \
+    "$@" "$MINISTACK_IMAGE" >/dev/null
+}
+
 stop_container() {
   docker stop -t 10 "$1" >/dev/null 2>&1 || true
   while docker inspect "$1" >/dev/null 2>&1; do sleep 0.2; done
@@ -46,6 +57,10 @@ floci_healthy() {
 aws_emulator_healthy() {
   [ -f "$AWS_EMULATOR_FILES/ca.pem" ] &&
     [ "$(curl -s --cacert "$AWS_EMULATOR_FILES/ca.pem" "$AWS_EMULATOR_ENDPOINT/__admin/health")" = "ok" ]
+}
+
+ministack_healthy() {
+  [ "$(curl -s -o /dev/null -w '%{http_code}' "$MINISTACK_ENDPOINT/_ministack/health")" = "200" ]
 }
 
 wait_healthy() {
@@ -67,6 +82,12 @@ count_emulator_files() {
 floci_cli_env() {
   env -u AWS_PROFILE -u AWS_SESSION_TOKEN AWS_ACCESS_KEY_ID=test AWS_SECRET_ACCESS_KEY=test \
     AWS_REGION=us-east-1 AWS_DEFAULT_REGION=us-east-1 AWS_ENDPOINT_URL="$FLOCI_ENDPOINT" \
+    AWS_CONFIG_FILE=/dev/null AWS_SHARED_CREDENTIALS_FILE=/dev/null "$@"
+}
+
+ministack_cli_env() {
+  env -u AWS_PROFILE -u AWS_SESSION_TOKEN AWS_ACCESS_KEY_ID=test AWS_SECRET_ACCESS_KEY=test \
+    AWS_REGION=us-east-1 AWS_DEFAULT_REGION=us-east-1 AWS_ENDPOINT_URL="$MINISTACK_ENDPOINT" \
     AWS_CONFIG_FILE=/dev/null AWS_SHARED_CREDENTIALS_FILE=/dev/null "$@"
 }
 

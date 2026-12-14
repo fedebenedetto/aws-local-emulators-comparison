@@ -19,3 +19,14 @@ floci-run2.trx: 33/35 (SQS 11/11, S3 11/12, Secrets Manager 10/10, IAM 1/2)
 floci-run3.trx: 33/35 (SQS 11/11, S3 11/12, Secrets Manager 10/10, IAM 1/2)
     FAIL UserWithDenyPolicy_IsDeniedOnListQueues: Assert.ThrowsAny() Failure: No exception was thrown
     FAIL S3_PutBucketWithInvalidName_ThrowsInvalidBucketName: Assert.ThrowsAny() Failure: No exception was thrown
+ministack-iam-enforcement.trx: 34/35 (SQS 11/11, S3 12/12, Secrets Manager 9/10, IAM 2/2)
+    FAIL SecretsManager_CreateWithStringAndBinary_IsRejected: Assert.ThrowsAny() Failure: No exception was thrown
+ministack-run1.trx: 33/35 (SQS 11/11, S3 12/12, Secrets Manager 9/10, IAM 1/2)
+    FAIL SecretsManager_CreateWithStringAndBinary_IsRejected: Assert.ThrowsAny() Failure: No exception was thrown
+    FAIL UserWithDenyPolicy_IsDeniedOnListQueues: Assert.ThrowsAny() Failure: No exception was thrown
+ministack-run2.trx: 33/35 (SQS 11/11, S3 12/12, Secrets Manager 9/10, IAM 1/2)
+    FAIL SecretsManager_CreateWithStringAndBinary_IsRejected: Assert.ThrowsAny() Failure: No exception was thrown
+    FAIL UserWithDenyPolicy_IsDeniedOnListQueues: Assert.ThrowsAny() Failure: No exception was thrown
+ministack-run3.trx: 33/35 (SQS 11/11, S3 12/12, Secrets Manager 9/10, IAM 1/2)
+    FAIL SecretsManager_CreateWithStringAndBinary_IsRejected: Assert.ThrowsAny() Failure: No exception was thrown
+    FAIL UserWithDenyPolicy_IsDeniedOnListQueues: Assert.ThrowsAny() Failure: No exception was thrown

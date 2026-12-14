@@ -1,23 +1,56 @@
-# floci vs the official AWS local emulator
+# floci, Ministack and the official AWS local emulator
 
-One integration test suite, run unchanged against two local AWS emulators:
+One integration test suite, run unchanged against three local AWS emulators:
 
 - [floci](https://github.com/floci-io/floci) 2.4.0 (`floci/floci` image, pinned by digest in `scripts/common.sh`)
 - [AWS Emulator](https://github.com/aws/aws-emulator) 1.0.337, the official one (image built locally from the
   Dockerfile in its user guide)
+- [Ministack](https://github.com/ministackorg/ministack) 1.6.1 (`ministackorg/ministack` image, pinned by digest in
+  `scripts/common.sh`, default settings)
 
 The suite has 35 tests: SQS, S3 and Secrets Manager, plus two IAM policy checks. The target is selected with
 environment variables, so no test knows which emulator it is talking to.
 
-## Results (measured 2026-11-12)
+## Results
 
-| | floci 2.4.0 | AWS Emulator 1.0.337 |
-|---|---|---|
-| Suite (3 runs, same result each time) | 33/35 | 34/35 |
-| Startup to first healthy response, median of 30 | 476 ms | 618 ms |
+floci and the AWS Emulator were measured on 2026-11-12; Ministack was added on 2026-12-14, on the same Mac,
+with the same test code and the same .NET SDK.
 
-The startup ranges overlap (see `results/raw/startup-summary.txt`). Per-test details are in
-`results/raw/summary.txt`; the raw `.trx` and `.log` files are next to it.
+| | floci 2.4.0 | AWS Emulator 1.0.337 | Ministack 1.6.1 |
+|---|---|---|---|
+| Suite (3 runs, same result each time) | 33/35 | 34/35 | 33/35 |
+| Suite with opt-in IAM enforcement (1 run) | 34/35 | no such option | 34/35 |
+
+Which tests fail, with default settings:
+
+| Test | floci | AWS Emulator | Ministack |
+|---|---|---|---|
+| `UserWithDenyPolicy_IsDeniedOnListQueues` | fails | fails | fails |
+| `S3_PutBucketWithInvalidName_ThrowsInvalidBucketName` | fails | passes | passes |
+| `SecretsManager_CreateWithStringAndBinary_IsRejected` | passes | passes | fails |
+
+- IAM deny: none of the three enforces IAM policies by default. floci
+  (`FLOCI_SERVICES_IAM_ENFORCEMENT_ENABLED=true`) and Ministack (`AUTH=true`) have an opt-in flag, and with it the
+  test passes.
+- Invalid bucket name: floci creates a bucket named `Invalid_Bucket_<n>`; the AWS Emulator answers
+  `InvalidBucketName` (`results/raw/invalid-bucket-cli.txt`).
+- Secret with both values: Ministack accepts a `CreateSecret` that sets both `SecretString` and `SecretBinary`,
+  and returns both on read (`results/raw/ministack-secret-string-and-binary-cli.txt`). The `CreateSecret` API
+  reference says "Either SecretString or SecretBinary must have a value, but not both"; the other two emulators
+  reject the call.
+
+Startup to the first healthy response, median of 30 starts:
+
+| Session | floci 2.4.0 | AWS Emulator 1.0.337 | Ministack 1.6.1 |
+|---|---|---|---|
+| 2026-11-12 (`startup-summary.txt`) | 476 ms | 618 ms | not measured |
+| 2026-12-14, floci and Ministack interleaved (`startup-summary-2026-12-14.txt`) | 277 ms | not measured | 1147 ms |
+
+The two sessions are not comparable with each other: the same floci image took 476 ms in the first and 277 ms in
+the second, so compare only within a row. On 2026-11-12 the floci and AWS Emulator ranges overlap. On 2026-12-14
+they do not: the slowest floci start (352 ms) is faster than the fastest Ministack start (1015 ms).
+
+Per-test details are in `results/raw/summary.txt`; the raw `.trx` and `.log` files are next to it.
 
 ## What was NOT measured
 
@@ -30,6 +63,11 @@ The startup ranges overlap (see `results/raw/startup-summary.txt`). Per-test det
 - **Other services.** Only SQS, S3, Secrets Manager and two IAM checks.
 - **Other platforms.** Measured on one Apple silicon Mac, plus one run from a Linux container for the TLS
   variant.
+- **Ministack beyond the suite.** For Ministack only the suite (3 runs plus the `AUTH=true` run), startup and one
+  CLI cross-check were run. The restart, made-up keys and TLS checks were not, and only the default `light` image
+  was used (not the `full` one).
+- **All three on the same day.** The AWS Emulator image was not rebuilt on 2026-12-14: its Dockerfile downloads
+  `LTS/latest`, which would no longer be the 1.0.337 measured here.
 
 ## Requirements
 
@@ -73,12 +111,13 @@ Individual steps:
 
 | Script | What it does |
 |---|---|
-| `scripts/measure-startup.sh [runs]` | Time from `docker run` to the first healthy response, per emulator |
-| `scripts/run-tests.sh floci\|aws-emulator [label]` | Runs the suite against an emulator that is already up |
+| `scripts/measure-startup.sh [runs] [output-name]` | Time from `docker run` to first healthy response; `EMULATORS` picks which ones |
+| `scripts/run-tests.sh floci\|aws-emulator\|ministack [label]` | Runs the suite against an emulator that is already up |
 | `scripts/run-tests-linux-sslcertfile.sh` | Same suite from a Linux container, trusting the CA through `SSL_CERT_FILE` |
 | `scripts/check-restart-state.sh` | Seeds a bucket, a queue and a secret, restarts, lists what is left |
 | `scripts/check-invalid-bucket.sh` | Cross-checks one validation difference with the AWS CLI |
 | `scripts/check-auth.sh` | Sends a request signed with made-up keys to each emulator |
+| `scripts/check-secret-string-and-binary.sh` | Cross-checks the Secrets Manager difference of Ministack with the AWS CLI |
 | `scripts/summarize.py` | Per-service pass counts and failures from the `.trx` files |
 
 Run the scripts with `bash`, not `source`.
@@ -95,9 +134,10 @@ Run the scripts with `bash`, not `source`.
 
 ## Notes
 
-- Ports: floci is published on `4599` (not the default `4566`) and the AWS emulator on `9297`.
-- Credentials: floci gets the dummy pair `test`/`test`. The AWS emulator generates its own pair on every
-  start and the suite reads it from the file the emulator writes. No real AWS credentials are used: the
+- Ports: floci is published on `4599` (not the default `4566`), the AWS emulator on `9297` and Ministack on
+  `4598`.
+- Credentials: floci and Ministack get the dummy pair `test`/`test`. The AWS emulator generates its own pair on
+  every start and the suite reads it from the file the emulator writes. No real AWS credentials are used: the
   scripts unset the `AWS_*` variables and point the SDK and CLI at empty config files.
 - `results/raw/startup*.csv` keep only a truncated SHA-256 of each generated certificate and access key id, to
   show they change on every start. The keys themselves are not stored.

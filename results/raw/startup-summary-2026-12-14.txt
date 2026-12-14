@@ -1,0 +1,2 @@
+floci n 30 median 277.5 p25 268.5 p75 289.0 min 228 max 352
+ministack n 30 median 1147.0 p25 1122.25 p75 1166.25 min 1015 max 1285
